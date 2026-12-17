@@ -10,3 +10,18 @@ out/
 .mypy_cache/
 .ruff_cache/
 reports/
+
+# Environment and credentials
+.env.*
+.envrc
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.properties
+local.properties
+credentials.json
+secrets.json
