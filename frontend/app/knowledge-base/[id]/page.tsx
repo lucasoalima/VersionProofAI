@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Badge } from "@/components/Badge";
 import type { Doc, Revision } from "@/lib/api";
 
@@ -14,7 +15,7 @@ export default async function DocumentPage({ params }: { params: Promise<{ id: s
   return (
     <div className="space-y-6">
       <header>
-        <a className="muted text-sm underline" href="/knowledge-base">← Knowledge Base</a>
+        <Link className="muted text-sm underline" href="/knowledge-base">← Knowledge Base</Link>
         <h1 className="mt-2 text-2xl font-semibold tracking-tight">{doc.title}</h1>
         <div className="muted font-mono text-xs">{doc.external_id} · {doc.source_name} · <Badge value={doc.trust_level} /></div>
       </header>

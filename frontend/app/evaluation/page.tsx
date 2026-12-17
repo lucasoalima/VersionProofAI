@@ -33,7 +33,7 @@ export default async function EvaluationPage() {
         <h2 className="mb-2 font-medium">Reading the metrics</h2>
         <ul className="muted list-disc space-y-1 pl-5">
           <li><b>Outdated surfaced</b> — share of questions (with a known outdated source) where that source reached the top-k. Lower is better; the version constraint should drive it to 0.</li>
-          <li><b>Applicability accuracy</b> — top result's status matches the dataset's expectation; for "not applicable" cases, finding the source in the excluded list counts.</li>
+          <li><b>Applicability accuracy</b> — top result&apos;s status matches the dataset&apos;s expectation; for &quot;not applicable&quot; cases, finding the source in the excluded list counts.</li>
           <li><b>Recall/MRR/nDCG</b> are computed only over questions with supporting documents; abstention cases are excluded from them and scored by the abstention metric.</li>
           <li><b>A / B / C</b> — A answers from the model alone (needs an LLM; never simulated), B retrieves without a version constraint, C is the version-aware engine. Compare B and C on the <i>held_out</i> split; the dev split was used to tune C.</li>
           <li>Runs with model <code>hashed-bow-v1</code> use a deterministic bag-of-words embedding for offline tests — not a semantic model.</li>
